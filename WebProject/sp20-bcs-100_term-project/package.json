@@ -5,8 +5,8 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node Backend/server.js",
-    "dev": "nodemon Backend/server.js"
+    "start": "node init && node Backend/server.js",
+    "dev": "node init && nodemon Backend/server.js"
   },
   "author": "Saqib Ansari",
   "license": "ISC",
